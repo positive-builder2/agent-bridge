@@ -1,0 +1,2 @@
+Synthetic browser demo: NOT VERIFIED
+Observed failure: Chromium wrapper could not find its executable (exit 127). This is an environment limitation, not proof of extension failure. No screenshot of the actual browser extension is claimed.

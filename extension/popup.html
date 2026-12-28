@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Study Bridge</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="mark">S</div><div><h1>Study Bridge</h1><p>Share one page. Stay in control.</p></div><span class="pill">READ ONLY</span></header>
+<section><label for="token">Local pairing code</label><div class="row"><input id="token" type="password" placeholder="From your local terminal" autocomplete="off"><button id="save" class="secondary">Save</button></div><small>Never paste the code into ChatGPT. Only your browser stores it.</small></section>
+<section><h2>1. Preview your current page</h2><div class="row"><button id="preview">Preview text</button><button id="image" class="secondary" disabled>Include screenshot</button></div><label for="title">Page title</label><input id="title" readonly placeholder="No page selected"><label for="source">Page origin</label><input id="source" readonly><label for="body">Text to share (editable)</label><textarea id="body" rows="6" placeholder="Selected text, or visible page text"></textarea><img id="shot" alt="Screenshot preview" hidden><button id="removeImage" class="secondary" hidden>Remove screenshot</button>
+<small>Check the preview for personal information. Screenshots may include everything visible on the page.</small></section>
+<section><h2>2. Share only this preview</h2><button id="share" disabled>Share with local connector</button><div class="row"><button id="download" class="secondary" disabled>Download text</button><button id="clear" class="danger">Revoke shared page</button></div><p id="status" role="status">Nothing has been shared.</p><small>Sharing is manual. Snapshots expire after five minutes. No background capture.</small></section>
+<script src="popup.js"></script></body></html>

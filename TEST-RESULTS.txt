@@ -1,0 +1,23 @@
+test_auth_and_origin (test_bridge.HTTPTests.test_auth_and_origin) ... ok
+test_expiration_cleanup (test_bridge.HTTPTests.test_expiration_cleanup) ... ok
+test_invalid_update_preserves_snapshot (test_bridge.HTTPTests.test_invalid_update_preserves_snapshot) ... ok
+test_no_http_read (test_bridge.HTTPTests.test_no_http_read) ... ok
+test_valid_share_and_revoke (test_bridge.HTTPTests.test_valid_share_and_revoke) ... ok
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+ok
+test_empty (test_bridge.StateTests.test_empty) ... ok
+test_expiry (test_bridge.StateTests.test_expiry) ... ok
+test_image (test_bridge.StateTests.test_image) ... ok
+test_replace_and_clear (test_bridge.StateTests.test_replace_and_clear) ... ok
+test_validation (test_bridge.StateTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 5.274s
+
+OK
+
+JavaScript syntax check: PASS
